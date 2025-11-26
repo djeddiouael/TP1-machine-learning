@@ -1,5 +1,5 @@
-## 🎯 Objectifs du TP
+## 🎯 Lab Objectives
 
-1. Installation de Python via Anaconda et utilisation des Jupyter Notebooks
-2. Exécution d'instructions Python de base et utilisation des librairies NumPy et Pandas
-3. Chargement et visualisation de données
+1. Set up Python using Anaconda and learn to use Jupyter Notebooks
+2. Execute basic Python instructions and use fundamental libraries like NumPy and Pandas
+3. Load and visualize data
